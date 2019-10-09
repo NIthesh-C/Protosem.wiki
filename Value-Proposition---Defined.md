@@ -30,3 +30,4 @@ That’s why we always remind innovation teams that we work with that you don’
 **for 2.**![](https://www.strategyzer.com/hs-fs/hubfs/Blog/fred-value-prop-pains-gains-2.png?width=1950&name=fred-value-prop-pains-gains-2.png)
  
 
+*This article is subjected to copyright.* *This is intended for personal use only.* *This article was published by Frederic Etiemble in https://www.strategyzer.com .*
