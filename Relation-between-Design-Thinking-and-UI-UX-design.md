@@ -100,8 +100,8 @@ There are many web development online testing tools that can be very helpful dur
 In the end, use design thinking as a tool as well, and keep in mind the wise words of Dave Cronin, executive design director for industrial Internet applications at General Electrics, as he says:
 “Design thinking is an essential tool for simplifying and humanizing.”
  
-Design thinking process / Author: Dean Meyers for Visual Business Tools / Copyright license: CC-BY-ND 2.0
-CONCLUSION
+
+**CONCLUSION:**
 Design thinking process might seem a bit confusing until you dive into the matter of empathizing with users, defining problems, ideating for solutions, prototyping, and testing. And then, all of a sudden, if you are a web designer who specializes in UX or UI design, you realize that perfectly clear that design thinking principles refer to pretty much the same stages of a process as web design does.
 That is why these two processes are complementing each other, and that is the reason why mapping methods can truly contribute and be helpful throughout your every-day work as a designer.
 And to conclude, instead of a classic conclusion, here is our advice to you – use design thinking to truly think about your design.
