@@ -24,7 +24,8 @@ So, if you are preparing to create a website, gather your team of fellow designe
 Because, you know what they say – meeting the client’s expectations is excellent, but exceeding them is what will keep the designer in the business.
 
 **PRINCIPLES OF DESIGN THINKING PROCESS**
- 
+
+ ![](https://www.popwebdesign.net/popart_blog/wp-content/uploads/2018/05/Design-Thinking-5-stages-Interaction-Design-Foundation-2.jpg)
 
 Interaction Design Foundation defines design thinking as a “non-linear, iterative process which seeks to understand users, challenge assumptions, redefine problems and create innovative solutions to prototype and test”. As we could see in their collection of topical content on design thinking, this method consists of 5 phases – Empathize, Define, Ideate, Prototype, and Test.
 So, let us dive deeper within every one of these phases.
@@ -39,6 +40,8 @@ Empathy mapping is a way to define a rough user persona and characterize your ta
 UX specialists from the Nielsen Norman Group (NN/g) have created helpful templates and examples of various maps that could be used during the design thinking process.
 At NN/g, they define empathy map as a tool used for articulating what we know about a particular type of user, and they split it into four quadrants – Says, Thinks, Feels, and Does.
 This way, a designer has an insight into the user’s perspective regarding the tasks related to the product. For every type of users, a new empathy map should be used.
+
+![](https://www.popwebdesign.net/popart_blog/wp-content/uploads/2018/05/Empathy-map-example-NNG.jpg)
  
 
 **2.     DEFINE**
@@ -50,7 +53,7 @@ The journey map will defer depending on the time perspective you take.
 •	A prospective map should be used to outline how you expect users to behave with a completely new product.
 In his article on Medium, user research specialist Harry Brignull describes user journey map as defining steps through time on the horizontal axis, and themes for analysis on the vertical axis, which usually stays the same, while the horizontal axis changes.
  
-User journey map template by Harry Brignull / 
+![](https://www.popwebdesign.net/popart_blog/wp-content/uploads/2018/05/User-journey-map-example-Medium.jpg)
  As Brignull explains, points on the vertical axes are where a designer should start from.
 •	Actions are things the user needs to do to move to the next step.
 •	Questions are those that the user needs to answer before moving to the next step.
@@ -90,7 +93,8 @@ User experience specialists from Nielsen Norman Group would propose another usef
 A service blueprint, as they define it, visualizes the relationships between different service components – people, propositions, and processes – that are directly tied to points in a specific user journey.
 This kind of a map is split into four lanes – User/customer actions, Front stage actions, Back stage actions, and Support processes.
 It is chronological and hierarchical, and it should be used to discover weaknesses, opportunities for optimization, and to bridge cross-department efforts in the understanding of how the service is provided.
- 
+
+![](https://www.popwebdesign.net/popart_blog/wp-content/uploads/2018/05/Service-blueprint-example.jpg) 
 
 **5.     TEST**
 When you make a prototype of your website, the next stage is – testing its functions, usability, and utility for end-users.
@@ -100,7 +104,7 @@ There are many web development online testing tools that can be very helpful dur
 In the end, use design thinking as a tool as well, and keep in mind the wise words of Dave Cronin, executive design director for industrial Internet applications at General Electrics, as he says:
 “Design thinking is an essential tool for simplifying and humanizing.”
  
-
+![](https://www.popwebdesign.net/popart_blog/wp-content/uploads/2018/05/Design-thinking-process-author-Dean-Meyers-for-Visual-Business-Tools-licence-CC-BY-ND-2-0.jpg)
 **CONCLUSION:**
 Design thinking process might seem a bit confusing until you dive into the matter of empathizing with users, defining problems, ideating for solutions, prototyping, and testing. And then, all of a sudden, if you are a web designer who specializes in UX or UI design, you realize that perfectly clear that design thinking principles refer to pretty much the same stages of a process as web design does.
 That is why these two processes are complementing each other, and that is the reason why mapping methods can truly contribute and be helpful throughout your every-day work as a designer.
