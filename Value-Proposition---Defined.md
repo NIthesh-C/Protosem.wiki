@@ -24,10 +24,10 @@ The innovation journey is long and hard enough: it would be careless not to use 
 In both instances, whether you start with the customer to identify critical customer insights or start prototyping a new value proposition built on an existing key resource, you will soon need to go through a solid testing process to validate the fit between your value proposition and the customer segment.
 That’s why we always remind innovation teams that we work with that you don’t always have to start with the customer, but if you want to achieve fit, you have to end with the customer.
 
-**for 1.** ![](https://www.strategyzer.com/hs-fs/hubfs/Blog/value-propositon-1.png?width=1950&name=value-propositon-1.png)
+**For 1.** ![](https://www.strategyzer.com/hs-fs/hubfs/Blog/value-propositon-1.png?width=1950&name=value-propositon-1.png)
 
 
-**for 2.**![](https://www.strategyzer.com/hs-fs/hubfs/Blog/fred-value-prop-pains-gains-2.png?width=1950&name=fred-value-prop-pains-gains-2.png)
+**For 2.**![](https://www.strategyzer.com/hs-fs/hubfs/Blog/fred-value-prop-pains-gains-2.png?width=1950&name=fred-value-prop-pains-gains-2.png)
  
 
 *This article is subjected to copyright.* *This is intended for personal use only.* *This article was published by Frederic Etiemble in https://www.strategyzer.com .*
