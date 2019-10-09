@@ -108,3 +108,4 @@ And to conclude, instead of a classic conclusion, here is our advice to you – 
 Keep your team members close, work together on ideas, brainstorm, evaluate every decision, prototype, prototype, prototype, test it on real users, and revise your web design solutions until they are simplified and humanized.
 
 
+**This article is Subjected to copyright** *This article was published by Nađa Božović in www.popwebdesign.net* 
